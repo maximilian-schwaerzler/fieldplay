@@ -8,9 +8,6 @@ services:
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.fieldplay.rule=Host(`fieldplay.mschwaerzler.com`)"
-      - "traefik.http.routers.fieldplay.entrypoints=websecure"
-      - "traefik.http.routers.fieldplay.tls=true"
-      - "traefik.http.routers.fieldplay.tls.certresolver=le"
     networks:
       - proxy
 
